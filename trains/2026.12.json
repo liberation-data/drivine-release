@@ -1,0 +1,15 @@
+{
+  "train": "2026.12",
+  "spec": "v0.54.4",
+  "libraries": {
+    "drivine4j": "9.0.0",
+    "drivine": "9.0.0",
+    "drivine-python": "9.0.0"
+  },
+  "released": null,
+  "pending": [
+    "drivine4j",
+    "drivine",
+    "drivine-python"
+  ]
+}
